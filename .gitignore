@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated model and prediction artifacts
+outputs/*
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/*.png
+!outputs/metrics.json
+
+# Temporary files
+*.log
+
+

@@ -1,0 +1,109 @@
+{
+  "best_model": "random_forest",
+  "model_selection": "5-fold stratified CV macro F1 on training data",
+  "active_fighters": 3368,
+  "excluded_inactive_fighters": 743,
+  "label_threshold": 2.29875,
+  "train_rows": 2694,
+  "test_rows": 674,
+  "train_label_counts": {
+    "Striker": 1347,
+    "Grappler": 1347
+  },
+  "test_label_counts": {
+    "Grappler": 364,
+    "Striker": 310
+  },
+  "models": {
+    "random_forest": {
+      "accuracy": 0.7789317507418397,
+      "macro_f1": 0.7772246808416242,
+      "weighted_f1": 0.7787870838011435,
+      "roc_auc": 0.8640021269053527,
+      "confusion_matrix": [
+        [
+          292,
+          72
+        ],
+        [
+          77,
+          233
+        ]
+      ],
+      "classification_report": {
+        "Grappler": {
+          "precision": 0.7913279132791328,
+          "recall": 0.8021978021978022,
+          "f1-score": 0.7967257844474761,
+          "support": 364.0
+        },
+        "Striker": {
+          "precision": 0.7639344262295082,
+          "recall": 0.7516129032258064,
+          "f1-score": 0.7577235772357723,
+          "support": 310.0
+        },
+        "accuracy": 0.7789317507418397,
+        "macro avg": {
+          "precision": 0.7776311697543206,
+          "recall": 0.7769053527118044,
+          "f1-score": 0.7772246808416242,
+          "support": 674.0
+        },
+        "weighted avg": {
+          "precision": 0.7787285349625398,
+          "recall": 0.7789317507418397,
+          "f1-score": 0.7787870838011435,
+          "support": 674.0
+        }
+      },
+      "cv_macro_f1_mean": 0.7813292104248204,
+      "cv_macro_f1_std": 0.01853045672532361
+    },
+    "logistic_regression": {
+      "accuracy": 0.7818991097922848,
+      "macro_f1": 0.7812398571892243,
+      "weighted_f1": 0.7822020096369344,
+      "roc_auc": 0.8604041120170152,
+      "confusion_matrix": [
+        [
+          282,
+          82
+        ],
+        [
+          65,
+          245
+        ]
+      ],
+      "classification_report": {
+        "Grappler": {
+          "precision": 0.8126801152737753,
+          "recall": 0.7747252747252747,
+          "f1-score": 0.7932489451476793,
+          "support": 364.0
+        },
+        "Striker": {
+          "precision": 0.7492354740061162,
+          "recall": 0.7903225806451613,
+          "f1-score": 0.7692307692307693,
+          "support": 310.0
+        },
+        "accuracy": 0.7818991097922848,
+        "macro avg": {
+          "precision": 0.7809577946399457,
+          "recall": 0.7825239276852181,
+          "f1-score": 0.7812398571892243,
+          "support": 674.0
+        },
+        "weighted avg": {
+          "precision": 0.7834993455512614,
+          "recall": 0.7818991097922848,
+          "f1-score": 0.7822020096369344,
+          "support": 674.0
+        }
+      },
+      "cv_macro_f1_mean": 0.7775591528139415,
+      "cv_macro_f1_std": 0.017353028453270147
+    }
+  }
+}
