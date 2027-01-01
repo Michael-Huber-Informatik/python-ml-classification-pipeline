@@ -1,6 +1,9 @@
-# MMA Fighter Style Analyzer
+# End-to-End Machine Learning Classification Pipeline
 
-An end-to-end machine learning project that explores UFC fighter statistics and trains a classifier to distinguish heuristic **Striker** and **Grappler** profiles.
+A reproducible Python project demonstrating feature engineering, preprocessing,
+model comparison, cross-validation, evaluation, model persistence, and CSV inference
+using pandas, NumPy, scikit-learn, Matplotlib, and Seaborn. The included example
+uses UFC fighter statistics to classify heuristic **Striker** and **Grappler** profiles.
 
 > **Important limitation:** the dataset does not contain official fighting-style labels. The labels in this project are transparent pseudo-labels derived from striking and grappling volume. The reported metrics measure how well a model reproduces that heuristic from other features; they are not validation against real-world fighter styles.
 
