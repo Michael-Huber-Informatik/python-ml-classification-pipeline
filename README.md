@@ -5,7 +5,7 @@ model comparison, cross-validation, evaluation, model persistence, and CSV infer
 using pandas, NumPy, scikit-learn, Matplotlib, and Seaborn. The included example
 uses UFC fighter statistics to classify heuristic **Striker** and **Grappler** profiles.
 
-> **Important limitation:** the dataset does not contain official fighting-style labels. The labels in this project are transparent pseudo-labels derived from striking and grappling volume. The reported metrics measure how well a model reproduces that heuristic from other features; they are not validation against real-world fighter styles.
+
 
 ## Project contents
 
